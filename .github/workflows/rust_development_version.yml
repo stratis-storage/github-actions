@@ -80,6 +80,7 @@ jobs:
           set -e
 
           if [ "$CLIPPY_RESULT" -eq 0 ]; then
+            make fmt
             git add -u
             git commit --amend --no-edit
 
