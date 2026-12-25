@@ -18,6 +18,8 @@ runs:
         elif command -v apt-get >/dev/null 2>&1; then
           sudo apt-get -q update
           DEBIAN_FRONTEND=noninteractive sudo apt-get install -y jq
+        elif command -v brew >/dev/null 2>&1; then
+          brew install jq
         else
           echo "Can't install prerequisite"
           exit 1
